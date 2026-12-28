@@ -1,0 +1,802 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Priya Jadhav | Data Analytics Portfolio</title>
+
+    <meta name="description" content="Priya Jadhav's portfolio showcasing Data Analytics, Machine Learning and Data Engineering projects.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <span class="logo-icon">▥</span>
+        Priya Jadhav
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#contact" class="nav-contact">✉ Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="hello">Hi, I'm</p>
+
+        <h1>Priya Jadhav</h1>
+
+        <h2>
+            Data Analytics |
+            Machine Learning |
+            Data Engineering
+        </h2>
+
+        <p class="hero-description">
+            I am a Big Data Analytics postgraduate learner with a passion
+            for turning data into meaningful insights and building
+            intelligent solutions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn btn-primary">
+                Explore My Projects →
+            </a>
+
+            <a href="https://github.com/priya26jadhav"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-outline">
+                ◉ GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/priya-jadhav-60282b241/"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-outline">
+                in LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="profile-circle">
+
+            <!-- Upload your photo as assets/profile.jpg -->
+
+            <img src="assets/Profile.jpeg"
+                 alt="Priya Jadhav"
+                 onerror="this.style.display='none'; document.querySelector('.profile-fallback').style.display='flex';">
+
+            <div class="profile-fallback">
+                Your Photo
+            </div>
+
+        </div>
+
+        <div class="hero-decoration decoration-one"></div>
+        <div class="hero-decoration decoration-two"></div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section section-container" id="about">
+
+    <div class="about-content">
+
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <h2>About Me</h2>
+
+        <p>
+            I have completed my B.Tech in Information Technology and am
+            pursuing a Post Graduate Certificate Programme in Big Data
+            Analytics at C-DAC. My interests include data analytics,
+            business intelligence, machine learning and data engineering.
+        </p>
+
+    </div>
+
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <span class="stat-icon">▤</span>
+            <h3>2M+</h3>
+            <p>Transactions<br>Analysed</p>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-icon">🚀</span>
+            <h3>7</h3>
+            <p>Featured<br>Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-icon">🏆</span>
+            <h3>2</h3>
+            <p>Research<br>Publications</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="projects-section section-container" id="projects">
+
+    <div class="section-heading">
+
+        <div>
+            <p class="eyebrow">WHAT I HAVE BUILT</p>
+            <h2>Featured Projects</h2>
+
+            <p class="section-subtitle">
+                Projects demonstrating my skills in analytics,
+                machine learning and data engineering.
+            </p>
+        </div>
+
+        <div class="project-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="analytics">
+                Data Analytics
+            </button>
+
+            <button class="filter-btn" data-filter="ml">
+                Machine Learning
+            </button>
+
+            <button class="filter-btn" data-filter="engineering">
+                Data Engineering
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <article class="project-card" data-category="analytics">
+
+            <div class="project-image">
+                <img src="assets/Credit Risk.png"
+                     alt="Credit Risk Analysis"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    DATA ANALYTICS · STATISTICS
+                </span>
+
+                <h3>Credit Risk Analysis</h3>
+
+                <p>
+                    Analysed 307,507 loan applicants and 81 features
+                    to identify factors influencing loan default
+                    and assess credit risk.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>SciPy</span>
+                    <span>Tableau</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+
+        <article class="project-card" data-category="analytics">
+
+            <div class="project-image">
+                <img src="assets/E-commerce.png"
+                     alt="E-Commerce Transactions Analysis"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    DATA ANALYTICS · E-COMMERCE
+                </span>
+
+                <h3>E-Commerce Transactions Analysis</h3>
+
+                <p>
+                    Analysed 2 million e-commerce transactions
+                    to understand sales trends, returns,
+                    delivery performance and regional revenue.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>EDA</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav/Ecommerce-EDA-Capstone"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+
+        <article class="project-card" data-category="analytics">
+
+            <div class="project-image">
+                <img src="assets/zomato.png"
+                     alt="Zomato Bangalore Analysis"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    BUSINESS INTELLIGENCE
+                </span>
+
+                <h3>Zomato Bangalore Analysis</h3>
+
+                <p>
+                    Analysed Bangalore restaurant data using
+                    Python and MySQL and developed a Power BI
+                    dashboard to explore ratings and pricing.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>MySQL</span>
+                    <span>Power BI</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+
+        <article class="project-card" data-category="engineering">
+
+            <div class="project-image">
+                <img src="assets/stock-market.png"
+                     alt="Stock Market Data Pipeline"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    DATA ENGINEERING
+                </span>
+
+                <h3>Stock Market Data Pipeline</h3>
+
+                <p>
+                    Built a Databricks ETL pipeline to collect
+                    and process stock market data using
+                    Alpha Vantage API.
+                </p>
+
+                <div class="tags">
+                    <span>Databricks</span>
+                    <span>PySpark</span>
+                    <span>Delta Lake</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 5 -->
+
+        <article class="project-card" data-category="engineering">
+
+            <div class="project-image">
+                <img src="assets/GridSense.png"
+                     alt="GridSense Data Engineering"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    DATA ENGINEERING · STREAMING
+                </span>
+
+                <h3>GridSense</h3>
+
+                <p>
+                    Designed a real-time data pipeline concept
+                    using Kafka and PySpark for smart grid
+                    monitoring.
+                </p>
+
+                <div class="tags">
+                    <span>Apache Kafka</span>
+                    <span>PySpark</span>
+                    <span>Databricks</span>
+                    <span>Delta Lake</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 6 -->
+
+        <article class="project-card" data-category="ml">
+
+            <div class="project-image">
+                <img src="assets/Urban Flood Alert.png"
+                     alt="Urban Flood Alert System"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    MACHINE LEARNING
+                </span>
+
+                <h3>Urban Flood Alert System</h3>
+
+                <p>
+                    Developed a machine learning model to
+                    predict flood-prone areas and support
+                    timely alerts using environmental data.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Random Forest</span>
+                    <span>Twilio API</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 7 -->
+
+        <article class="project-card" data-category="ml">
+
+            <div class="project-image">
+                <img src="assets/PDF sumaarizer.png"
+                     alt="Smart PDF Summarizer"
+                     loading="lazy">
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    AI · NLP
+                </span>
+
+                <h3>Smart PDF Summarizer</h3>
+
+                <p>
+                    Developed a multilingual PDF summarization
+                    application that generates concise summaries
+                    in English, Hindi and Marathi.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>LangChain</span>
+                </div>
+
+                <a href="https://github.com/priya26jadhav"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    ◉ View Project →
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- 03 SKILLS SECTION -->
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies and tools used across my analytics and data engineering work.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-icon">◫</div>
+            <h3>Data Analytics & BI</h3>
+            <div class="skill-list">
+                <span>Exploratory Data Analysis</span>
+                <span>Power BI</span>
+                <span>Excel</span>
+                <span>Data Visualization</span>
+                <span>DAX</span>
+                <span>Data Modeling</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⌘</div>
+            <h3>Programming & Statistics</h3>
+            <div class="skill-list">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>R</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>SciPy</span>
+                <span>Hypothesis Testing</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">▤</div>
+            <h3>Machine Learning</h3>
+            <div class="skill-list">
+                <span>Linear Regression</span>
+                <span>Logistic Regression</span>
+                <span>Decision Trees</span>
+                <span>Random Forest</span>
+                <span>Scikit-learn</span>
+                <span>Model Evaluation</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⌁</div>
+            <h3>Data Engineering</h3>
+            <div class="skill-list">
+                <span>Apache Kafka</span>
+                <span>PySpark</span>
+                <span>Databricks</span>
+                <span>Delta Lake</span>
+                <span>Structured Streaming</span>
+                <span>ETL Concepts</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">▦</div>
+            <h3>Databases & Tools</h3>
+            <div class="skill-list">
+                <span>MySQL</span>
+                <span>MongoDB</span>
+                <span>Jupyter Notebook</span>
+                <span>Google Colab</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- EDUCATION & EXPERIENCE -->
+
+<section class="education-section section-container" id="education">
+
+    <div class="section-title">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Education & Experience</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">Aug 2026 – Feb 2027</span>
+                <h3>PGCP – Big Data Analytics</h3>
+                <h4>C-DAC, Kharghar</h4>
+                <p>Post Graduate Certificate Programme focused on Big Data Analytics, data engineering and machine learning.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">2021 – 2025</span>
+                <h3>B.Tech – Information Technology</h3>
+                <h4>Sanjivani College of Engineering</h4>
+                <p>CGPA: 7.8/10</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span class="timeline-date">Internship</span>
+                <h3>Salesforce Internship</h3>
+                <h4>Salesforce</h4>
+                <p>Academic internship experience.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PUBLICATIONS & ACHIEVEMENTS -->
+
+<section class="achievements-section section-container" id="publications">
+
+    <div class="section-title">
+        <p class="eyebrow">RESEARCH & RECOGNITION</p>
+        <h2>Publications & Achievements</h2>
+    </div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card">
+            <span class="achievement-icon">📄</span>
+            <div>
+                <h3>IoT-Based Autonomous Robots for Garbage Collection in Smart Cities</h3>
+                <p>IEEE ICICV 2024</p>
+                <a href="https://ieeexplore.ieee.org/document/10511144"
+                   target="_blank" rel="noopener noreferrer">View Publication →</a>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">📄</span>
+            <div>
+                <h3>EDA for Survey of Social Media on Mental Health with Automation</h3>
+                <p>IEEE ICCAKM 2023</p>
+                <a href="https://ieeexplore.ieee.org/document/10449595"
+                   target="_blank" rel="noopener noreferrer">View Publication →</a>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">🏅</span>
+            <div>
+                <h3>Design Registration – Smart USB Pendrive</h3>
+                <p>Registration No. 415046-001 · 2026</p>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">🏆</span>
+            <div>
+                <h3>Bosch Road Safety Hackathon</h3>
+                <p>Finalist</p>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">🏆</span>
+            <div>
+                <h3>CybageKhushboo Tech Fest, Pune</h3>
+                <p>Finalist</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section class="certifications-section section-container" id="certificates">
+
+    <div class="section-title">
+        <p class="eyebrow">CONTINUOUS LEARNING</p>
+        <h2>Certifications</h2>
+    </div>
+
+    <div class="certification-list">
+
+        <div class="certification-item">
+            <span>🐍</span>
+            <div>
+                <h3>Certified Python Foundations (CPF)</h3>
+                <p>Career Credentials · September 2026</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <span>🗄️</span>
+            <div>
+                <h3>Database Management System</h3>
+                <p>NPTEL · March 2023</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <span>💻</span>
+            <div>
+                <h3>Object Oriented System Development</h3>
+                <p>NPTEL · April 2024</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <span>☕</span>
+            <div>
+                <h3>Java Full Stack</h3>
+                <p>Wipro · August 2024</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <span>🌐</span>
+            <div>
+                <h3>E-Business</h3>
+                <p>NPTEL · November 2024</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <span>☁️</span>
+            <div>
+                <h3>Google Cloud Computing Foundations</h3>
+                <p>NPTEL · November 2024</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-box section-container">
+
+        <div class="contact-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Let's Build Something Together</h2>
+            <p>
+                Interested in opportunities in Data Analytics,
+                Business Analytics, Machine Learning and Data Engineering.
+                Feel free to connect with me.
+            </p>
+        </div>
+
+        <div class="contact-links">
+
+            <a href="mailto:priyajadhavprj2003@gmail.com">
+                ✉ Email Me
+            </a>
+
+            <a href="https://github.com/priya26jadhav"
+               target="_blank" rel="noopener noreferrer">
+                ◉ GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/priya-jadhav-60282b241/"
+               target="_blank" rel="noopener noreferrer">
+                in LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Priya Jadhav | All Rights Reserved.
+    </div>
+
+</section>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
